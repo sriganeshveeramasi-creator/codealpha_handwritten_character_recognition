@@ -1,0 +1,37 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Datasets (keep folder placeholders tracked)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained model files (keep folder placeholder tracked)
+models/*.h5
+models/*.keras
+models/*.weights.h5
+models/*.pb
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
