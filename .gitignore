@@ -24,9 +24,10 @@ data/raw/*
 data/processed/*
 !data/processed/.gitkeep
 
-# Trained model files (keep folder placeholder tracked)
+# Trained model files (keep folder placeholder and shared CNN model tracked)
 models/*.h5
 models/*.keras
+!models/digit_cnn.keras
 models/*.weights.h5
 models/*.pb
 
